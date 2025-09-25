@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background: #f0f0f0; }
+.container { width: 400px; margin: 50px auto; padding: 20px; background: #fff; border-radius: 8px; }
+input, textarea { width: 100%; margin-bottom: 10px; padding: 8px; }
+button { padding: 10px 15px; background: #007BFF; color: white; border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background: #0056b3; }
+.disease-card { border: 1px solid #ddd; padding: 10px; margin: 10px 0; border-radius: 5px; background: #fafafa; }
